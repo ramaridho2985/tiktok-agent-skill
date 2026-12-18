@@ -1,6 +1,6 @@
 # Referensi tool
 
-12 skrip, semuanya Python 3.9+ standar library. Path relatif terhadap root repo
+12 skrip, semuanya Python 3.10+ standar library. Path relatif terhadap root repo
 (di bundle Claude Desktop semuanya ada di `scripts/`). Setiap tool punya `--help`-nya sendiri: jalankan
 tanpa argumen untuk melihat dokumentasi lengkap.
 

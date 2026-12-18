@@ -1,0 +1,28 @@
+name: ✨ Usulan fitur
+description: Formula hook baru, mode baru, alias kolom export, atau fakta platform
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Jenis usulan
+      options:
+        - formula hook baru
+        - skill / mode baru
+        - alias kolom export TikTok Studio
+        - pembaruan fakta platform
+        - lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Usulannya
+      description: Apa yang ingin ditambahkan dan kenapa berguna untuk kreator.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Sumber (untuk fakta platform)
+      description: Link resmi TikTok, studi vendor, atau laporan kreator. Fakta tanpa sumber diberi label [myth].

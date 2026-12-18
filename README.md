@@ -1,24 +1,66 @@
 <div align="center">
 
-# 🎬 tiktok-agent-skill
+<img src="assets/banner.svg" alt="tiktok-agent-skill — 16 skill Claude dan 12 tool Python untuk menjalankan akun TikTok" width="100%">
 
-**16 skill Claude untuk menjalankan akun TikTok dari riset sampai upload, dengan 12 tool Python yang benar-benar jalan.**
+<h3>16 skill Claude untuk menjalankan akun TikTok dari riset sampai upload,<br>dengan 12 tool Python yang benar-benar jalan.</h3>
 
-Dwibahasa Indonesia + English · Paham TikTok Shop by Tokopedia · Claude Code **dan** Claude Desktop
+<p>
+  <a href="https://github.com/ramaridho2985/tiktok-agent-skill/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ramaridho2985/tiktok-agent-skill/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/deps-stdlib%20only-3fb950?style=for-the-badge" alt="stdlib only">
+  <img src="https://img.shields.io/badge/Claude-Code%20%2B%20Desktop-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code + Desktop">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ramaridho2985/tiktok-agent-skill?style=for-the-badge&color=111111" alt="MIT"></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/skills-16-fe2c55?style=flat-square" alt="16 skills">
+  <img src="https://img.shields.io/badge/tools-12-25f4ee?style=flat-square" alt="12 tools">
+  <img src="https://img.shields.io/badge/hook%20formula-28-white?style=flat-square" alt="28 hook formula">
+  <img src="https://img.shields.io/badge/tes-15%20%C2%B7%203%20OS-8250df?style=flat-square" alt="15 tes, 3 OS">
+  <img src="https://img.shields.io/badge/bahasa-ID%20%2B%20EN-ff9f1c?style=flat-square" alt="ID + EN">
+  <a href="https://github.com/ramaridho2985/tiktok-agent-skill/stargazers"><img src="https://img.shields.io/github/stars/ramaridho2985/tiktok-agent-skill?style=flat-square&color=yellow" alt="stars"></a>
+</p>
 
-[![ci](https://github.com/ramaridho2985/tiktok-agent-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/ramaridho2985/tiktok-agent-skill/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
-![deps](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen)
-![skills](https://img.shields.io/badge/skills-16-ff0050)
-![license](https://img.shields.io/badge/license-MIT-black)
+<b>
+<a href="#-mulai-dalam-60-detik">Mulai</a> ·
+<a href="#-install">Install</a> ·
+<a href="#-16-skill">16 skill</a> ·
+<a href="#-12-tool-yang-benar-benar-jalan">Tool</a> ·
+<a href="#-contoh-nyata">Contoh</a> ·
+<a href="docs/WORKFLOWS.md">Alur kerja</a> ·
+<a href="docs/TOOLS.md">Referensi tool</a> ·
+<a href="#%EF%B8%8F-batasan-yang-jujur">Batasan</a>
+</b>
 
-[Install](#-install) · [16 skill](#-16-skill) · [Tool](#-12-tool-yang-benar-benar-jalan) · [Contoh](#-contoh-nyata) · [Alur kerja](docs/WORKFLOWS.md) · [Referensi tool](docs/TOOLS.md) · [Batasan](#-batasan-yang-jujur)
+<sub>Dwibahasa Indonesia + English · Paham TikTok Shop by Tokopedia · Claude Code <b>dan</b> Claude Desktop</sub>
 
 </div>
 
 ---
 
-## Kenapa ada repo ini
+## ⚡ Mulai dalam 60 detik
+
+```bash
+# 1. pasang plugin di Claude Code
+/plugin marketplace add ramaridho2985/tiktok-agent-skill
+/plugin install tiktok-agent@tiktok-agent-skill
+
+# 2. isi profil suara (sekali saja)
+#    ~/.claude/tiktok/voice.md  dan  ~/.claude/tiktok/niche.md
+
+# 3. minta apa saja
+> bikinin 3 hook buat video review serum kulit berminyak
+> ini export TikTok Studio aku, kenapa views turun?
+> cek video ini sebelum aku upload
+```
+
+> [!TIP]
+> Tidak pakai Claude Code? Unduh `tiktok-agent-skill.skill` dari [Releases](../../releases) dan unggah di
+> **Claude Desktop → Settings → Capabilities → Skills**. Detailnya di bagian [Install](#-install).
+
+
+---
+
+## 💡 Kenapa ada repo ini
 
 Kebanyakan "skill TikTok" berisi satu prompt panjang yang menyuruh Claude "bikin konten viral". Hasilnya
 generik: pembuka "hai guys", hashtag #fyp, dan klaim algoritma yang tidak pernah dikonfirmasi TikTok.
@@ -113,7 +155,7 @@ pip install -U "yt-dlp[default,curl-cffi]"    # fetch.py: data publik TikTok (cu
 pip install openai-whisper                      # transkripsi video tanpa caption
 pip install openpyxl                            # analytics.py membaca .xlsx
 ```
-Semua tool lain hanya butuh Python 3.9+.
+Semua tool lain hanya butuh Python 3.10+.
 
 ### Langkah wajib setelah install: profil suara
 Isi `~/.claude/tiktok/voice.md` (cara kamu bicara, kata yang tidak pernah kamu pakai, klaim yang tidak akan
@@ -172,6 +214,8 @@ Dokumentasi lengkap setiap flag: **[docs/TOOLS.md](docs/TOOLS.md)**.
 ## 🧪 Contoh nyata
 
 Output asli dari tool, bukan ilustrasi.
+
+<p align="center"><img src="assets/demo-hookscore.svg" alt="Output hookscore.py: hook tajam vs pembuka salam" width="820"></p>
 
 ### Skor hook: salam pembuka vs hook yang tajam
 ```text
@@ -315,3 +359,18 @@ drafts and never run without explicit approval). 12 stdlib-only Python tools, bi
 labeled platform facts (official vs vendor vs creator vs myth). Works as a Claude Code plugin or a single
 Claude Desktop skill. MIT.
 </details>
+
+---
+
+<div align="center">
+
+**Kalau repo ini membantu, beri ⭐ supaya lebih banyak kreator menemukannya.**
+
+<a href="https://github.com/ramaridho2985/tiktok-agent-skill/issues/new/choose">Laporkan bug</a> ·
+<a href="https://github.com/ramaridho2985/tiktok-agent-skill/issues/new/choose">Usulkan fitur</a> ·
+<a href="CHANGELOG.md">Changelog</a> ·
+<a href="#top">Kembali ke atas ↑</a>
+
+<sub>Dibuat oleh <a href="https://github.com/ramaridho2985">@ramaridho2985</a> · MIT License</sub>
+
+</div>

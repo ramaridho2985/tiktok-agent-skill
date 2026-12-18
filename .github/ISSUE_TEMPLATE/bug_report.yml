@@ -1,0 +1,40 @@
+name: 🐛 Laporan bug
+description: Tool atau skill tidak bekerja seperti seharusnya
+labels: [bug]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bagian yang bermasalah
+      options:
+        - tool Python (hookscore, caption, fetch, dll.)
+        - skill / SKILL.md
+        - installer
+        - bundle Claude Desktop
+        - lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Langkah untuk mengulang
+      description: Perintah persis yang dijalankan, atau prompt yang dikirim ke Claude.
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Yang diharapkan vs yang terjadi
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Lingkungan
+      placeholder: "Windows 11 · Python 3.12 · Claude Code 2.x"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output / traceback
+      render: text

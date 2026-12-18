@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📚 Referensi tool
+    url: https://github.com/ramaridho2985/tiktok-agent-skill/blob/main/docs/TOOLS.md
+    about: Semua flag dan contoh pemakaian 12 tool.
+  - name: 🗺️ Alur kerja
+    url: https://github.com/ramaridho2985/tiktok-agent-skill/blob/main/docs/WORKFLOWS.md
+    about: Skenario lengkap dari nol, audit, kompetitor, affiliate, LIVE, dan podcast.

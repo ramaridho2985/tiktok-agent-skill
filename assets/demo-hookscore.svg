@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="t">
+  <title id="t">hookscore.py output: a sharp hook vs a greeting opener</title>
+  <defs>
+    <style>
+      text{font:15px ui-monospace,'Cascadia Code',Consolas,'SF Mono',monospace;white-space:pre}
+      .dim{fill:#7d8590}.w{fill:#e6edf3}.c{fill:#25f4ee}.p{fill:#fe2c55}.g{fill:#3fb950}.y{fill:#d29922}
+      .ln{opacity:0;animation:in .35s ease-out forwards}
+      @keyframes in{to{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.ln{animation:none;opacity:1}}
+    </style>
+  </defs>
+  <rect width="900" height="470" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0 14a14 14 0 0 1 14-14h872a14 14 0 0 1 14 14v26H0z" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text x="450" y="25" text-anchor="middle" class="dim" style="font-size:13px">tt-script — hookscore.py</text>
+
+  <g transform="translate(24 70)">
+    <text class="ln" style="animation-delay:.1s"><tspan class="g">$</tspan><tspan class="w"> python skills/tt-script/hookscore.py hooks.txt --keyword "skincare kulit berminyak"</tspan></text>
+
+    <text y="36" class="ln w" style="animation-delay:.5s">  Kamu buang Rp 300 ribu sebulan buat skincare yang gak kerja di kulit berminyak</text>
+    <text y="60" class="ln" style="animation-delay:.7s"><tspan class="dim">    SPECIFICITY   62  </tspan><tspan class="c">████████████</tspan></text>
+    <text y="82" class="ln" style="animation-delay:.8s"><tspan class="dim">    ADDRESS       76  </tspan><tspan class="c">███████████████</tspan></text>
+    <text y="104" class="ln" style="animation-delay:.9s"><tspan class="dim">    STAKES        62  </tspan><tspan class="c">████████████</tspan></text>
+    <text y="126" class="ln" style="animation-delay:1.0s"><tspan class="dim">    BREVITY      100  </tspan><tspan class="c">████████████████████</tspan></text>
+    <text y="150" class="ln" style="animation-delay:1.2s"><tspan class="dim">    VERDICT       55  </tspan><tspan class="y">WORKABLE</tspan></text>
+    <text y="172" class="ln" style="animation-delay:1.3s"><tspan class="dim">    formula      </tspan><tspan class="w">The Cost  (2 patterns)</tspan></text>
+
+    <text y="214" class="ln w" style="animation-delay:1.7s">  Hai guys, jadi hari ini aku mau bahas skincare yang bagus banget</text>
+    <text y="238" class="ln" style="animation-delay:1.9s"><tspan class="dim">    SPECIFICITY    9  </tspan><tspan class="p">█</tspan></text>
+    <text y="260" class="ln" style="animation-delay:2.0s"><tspan class="dim">    BREVITY       55  </tspan><tspan class="p">███████████</tspan></text>
+    <text y="284" class="ln" style="animation-delay:2.2s"><tspan class="dim">    VERDICT       23  </tspan><tspan class="p">WEAK</tspan></text>
+    <text y="306" class="ln" style="animation-delay:2.3s"><tspan class="dim">    formula      </tspan><tspan class="w">Unclassified</tspan><tspan class="dim">  (usually a summary, not a hook)</tspan></text>
+    <text y="328" class="ln" style="animation-delay:2.5s"><tspan class="dim">    warning      </tspan><tspan class="y">opens with a greeting/intro - cut it, TikTok decides in ~1.5s</tspan></text>
+
+    <text y="370" class="ln" style="animation-delay:2.8s"><tspan class="g">$</tspan><tspan class="c"> ▍</tspan></text>
+  </g>
+</svg>
