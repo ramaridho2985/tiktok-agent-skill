@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tiktok-agent-skill",
+  "description": "The TikTok agent skill pack for Claude",
+  "owner": { "name": "tiktok-agent-skill" },
+  "plugins": [
+    {
+      "name": "tiktok-agent",
+      "description": "16 TikTok skills: scored hooks, SEO packaging, outlier research, teardowns, Studio analytics, retention, edit lists, safe zones, clipping, TikTok Shop, LIVE, carousels, comments, plans, audits, preflight and API publishing.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "tiktok-agent",
+  "description": "16 TikTok skills for Claude: a router plus specialists for hooks/scripts (scored), caption & hashtag SEO, trend/outlier research, video teardowns, TikTok Studio analytics & retention, edit decision lists & safe zones, clipping long videos, TikTok Shop affiliate scripts with GPM math, LIVE selling run sheets, photo carousels, comment triage, weekly plans, account audits, pre-post checks, and official Content Posting API uploads (draft by default). Bilingual English/Indonesian.",
+  "version": "1.0.0",
+  "author": { "name": "tiktok-agent-skill" },
+  "license": "MIT",
+  "keywords": ["tiktok", "tiktok-shop", "affiliate", "live-selling", "hooks", "seo", "analytics", "retention", "short-form", "indonesia"]
+}
